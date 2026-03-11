@@ -19,10 +19,30 @@ table{
   width: 100%;
   margin-top: 50px;
 }
-/* .DOWNLOAD{
-  display: inline-block;
-  margin-left: 600px;
-  margin-top: -900px;
+
+input{
+  padding: 8px;
+  width: 200px;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+button{
+  padding: 10px 20px;
+  background-color: rgb(57, 53, 91);
   color: white;
- 
-} */
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.DOWNLOAD{
+  display: inline;
+  position: relative;
+   padding: 10px 20px;
+  background-color: rgb(57, 53, 91);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 600px;
+top: -100px;
+}
